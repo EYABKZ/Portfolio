@@ -382,11 +382,45 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
     <section class="section" id="projets">
       <div class="conteneur">
         <div class="entete-section apparition">
-          <span class="surtitre">Projets académiques</span>
+          <span class="surtitre">Projets personnels &amp; académiques</span>
           <h2 class="titre-section">Des idées transformées en solutions</h2>
-          <p class="intro-section">Quelques projets qui illustrent mon approche du développement logiciel et de l'intégration de technologies.</p>
+          <p class="intro-section">Des projets personnels et académiques illustrant mon approche du développement logiciel, du Cloud Native et du Platform Engineering.</p>
         </div>
         <div class="grille-projets">
+
+          <!-- PROJET PERSONNEL : CLOUD-NATIVE TASKFLOW -->
+          <article class="carte carte-projet apparition">
+            <div class="visuel-projet visuel-stack" aria-label="Technologies utilisées : Java 21, Spring Boot, PostgreSQL, Flyway et Docker">
+              <div class="stack-orbit stack-orbit-one"></div>
+              <div class="stack-orbit stack-orbit-two"></div>
+              <div class="stack-core">
+                <span class="core-symbol">TF</span>
+                <strong>TASKFLOW</strong>
+                <small>CLOUD NATIVE</small>
+              </div>
+              <span class="stack-logo stack-angular"><b>J</b><small>Java 21</small></span>
+              <span class="stack-logo stack-spring"><b>S</b><small>Spring Boot</small></span>
+              <span class="stack-logo stack-docker"><b>D</b><small>Docker</small></span>
+              <span class="stack-logo stack-jwt"><b>PG</b><small>PostgreSQL</small></span>
+              <span class="stack-logo stack-eureka"><b>F</b><small>Flyway</small></span>
+              <span class="stack-logo stack-api"><b>API</b><small>REST</small></span>
+            </div>
+            <div class="meta-projet"><span>PROJET PERSONNEL · EN COURS</span><span class="annee">2026</span></div>
+            <h3>Cloud-Native TaskFlow</h3>
+            <p class="lieu-projet">Platform Engineering &amp; Cloud Native</p>
+            <p class="description-projet">Conception et développement d'une plateforme de gestion de tâches selon une approche Cloud Native. Le projet comprend actuellement un service de gestion des utilisateurs développé en Java 21 et Spring Boot, connecté à PostgreSQL. Il expose des API REST CRUD et intègre la validation des données, une gestion centralisée des exceptions ainsi que les migrations de base de données avec Flyway. Le service est conteneurisé avec un Dockerfile multi-stage et exécuté avec Docker Compose, avec persistance des données et contrôles de santé. Le projet dispose de 18 tests automatisés et évoluera progressivement vers Kubernetes, l'Infrastructure as Code et le GitOps.</p>
+            <div class="badges tags-projet">
+              <span class="badge">Java 21</span>
+              <span class="badge">Spring Boot</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">Flyway</span>
+              <span class="badge">Docker</span>
+              <span class="badge">Docker Compose</span>
+            </div>
+            <a class="lien-factice" href="https://github.com/EYABKZ/cloud-native-taskflow" target="_blank" rel="noopener noreferrer" aria-label="Voir le projet Cloud-Native TaskFlow sur GitHub">Voir sur GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          </article>
+
+          <!-- PROJET ACADÉMIQUE : E-LEARNING -->
           <article class="carte carte-projet apparition">
             <div class="visuel-projet visuel-stack visuel-elearning" aria-label="Technologies utilisées : Angular, Spring Boot, Docker, Eureka, JWT et API Gateway">
               <div class="stack-orbit stack-orbit-one"></div><div class="stack-orbit stack-orbit-two"></div>
@@ -405,6 +439,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
             <div class="badges tags-projet"><span class="badge">Spring Boot</span><span class="badge">Angular</span><span class="badge">Microservices</span><span class="badge">Docker</span></div>
             <a class="lien-factice" href="#contact" aria-label="En savoir plus sur la plateforme E-Learning Intelligente, contacter Eya">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
           </article>
+
+          <!-- PROJET ACADÉMIQUE : AGENCE DE VOYAGE -->
           <article class="carte carte-projet apparition">
             <div class="visuel-projet visuel-stack visuel-voyage" aria-label="Technologies utilisées : Symfony, PHP, JavaFX et MySQL">
               <div class="travel-route route-one"></div><div class="travel-route route-two"></div>
@@ -421,6 +457,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
             <div class="badges tags-projet"><span class="badge">Symfony</span><span class="badge">PHP</span><span class="badge">JavaFX</span><span class="badge">MySQL</span></div>
             <a class="lien-factice" href="#contact" aria-label="En savoir plus sur le système multi-plateforme, contacter Eya">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
           </article>
+
         </div>
       </div>
     </section>
